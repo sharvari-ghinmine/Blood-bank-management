@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="mb-4">Blood Stock</h2>
+
+<form method="POST" action="/update_stock">
+<table class="table table-bordered table-striped shadow-sm">
+  <tr>
+    <th>Blood Group</th>
+    <th>Units</th>
+  </tr>
+
+  {% for s in stock %}
+  <tr>
+    <td>
+      {{ s.blood_group }}
+      <input type="hidden" name="blood" value="{{ s.blood_group }}">
+    </td>
+    <td>
+      <input type="number" name="units" value="{{ s.units }}" class="form-control w-50">
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+
+<button class="btn btn-danger">Update Stock</button>
+</form>
+
+{% endblock %}
+

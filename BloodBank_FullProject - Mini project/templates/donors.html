@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="d-flex justify-content-between mb-3">
+  <h2>Donors</h2>
+  <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#addModal">Add Donor</button>
+</div>
+
+
+<table class="table table-bordered table-striped shadow-sm">
+  <tr>
+    <th>Name</th>
+    <th>Blood Group</th>
+    <th>Age</th>
+    <th>Phone</th>
+  </tr>
+  {% for d in donors %}
+  <tr>
+    <td>{{ d.name }}</td>
+    <td>{{ d.blood_group }}</td>
+    <td>{{ d.age }}</td>
+    <td>{{ d.phone }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<!-- Modal -->
+<div class="modal fade" id="addModal">
+  <div class="modal-dialog">
+    <form method="POST" action="/add_donor" class="modal-content">
+      <div class="modal-header">
+        <h5>Add Donor</h5>
+      </div>
+      <div class="modal-body">
+
+        <input name="name" class="form-control mb-2" placeholder="Name">
+        <input name="blood" class="form-control mb-2" placeholder="Blood Group">
+        <input name="age" class="form-control mb-2" placeholder="Age">
+        <input name="phone" class="form-control mb-2" placeholder="Phone">
+
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button class="btn btn-danger">Add</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+{% endblock %}

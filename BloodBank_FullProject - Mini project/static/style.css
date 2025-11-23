@@ -1,0 +1,63 @@
+/* Smooth modern font */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Card shadow & hover */
+.card {
+  border-radius: 14px;
+  transition: 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Table styling */
+table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table thead {
+  background: #dc3545;
+  color: white;
+  font-weight: bold;
+}
+
+/* Center modal nicely */
+.modal-content {
+  border-radius: 14px;
+}
+
+/* Navbar polish */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Button rounding */
+.btn {
+  border-radius: 10px !important;
+  font-weight: 500;
+}
+
+/* Flash messages */
+.alert {
+  border-radius: 10px;
+  font-weight: 500;
+  padding: 14px 18px;
+}

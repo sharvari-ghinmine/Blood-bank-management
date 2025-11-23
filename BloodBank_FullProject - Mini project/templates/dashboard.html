@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="mb-4 fw-bold">Dashboard</h2>
+
+<div class="row">
+{% for s in stock %}
+  <div class="col-md-3">
+    <div class="card mb-3 shadow">
+      <div class="card-body text-center">
+        <h4>{{ s.blood_group }}</h4>
+        <p>{{ s.units }} Units</p>
+      </div>
+    </div>
+  </div>
+{% endfor %}
+</div>
+
+{% endblock %}
